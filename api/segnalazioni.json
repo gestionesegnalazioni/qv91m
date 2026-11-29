@@ -1,6 +1,6 @@
 {
-  "aggiornatoIl": "2026-11-28T04:59:25.694Z",
-  "numeroSegnalazioni": 349,
+  "aggiornatoIl": "2026-11-29T11:00:53.546Z",
+  "numeroSegnalazioni": 352,
   "segnalazioni": [
     {
       "id": "0cYEr5uo7sRHBgS3OJiH",
@@ -613,6 +613,20 @@
       "order": null
     },
     {
+      "id": "5U3kaFryMYGtsXF0j8oC",
+      "bus": "A5119",
+      "desc": "Spia anomalia motore",
+      "date": [
+        "2026-11-28"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-11-28T15:50:39.987Z",
+      "order": null
+    },
+    {
       "id": "5pADio5uUN4kNKzutfr7",
       "bus": "A4148",
       "desc": "Dalle bocchette del cruscotto non esce aria",
@@ -731,7 +745,8 @@
         "2026-11-23",
         "2026-11-25",
         "2026-11-26",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-11-28"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -2233,6 +2248,18 @@
       "order": null
     },
     {
+      "id": "O4OsqWjQKEMG4ho3yTDj",
+      "bus": "B5033",
+      "desc": "Aria fredda da sbrinatore e riscaldamento",
+      "date": [],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-11-28T10:27:12.320Z",
+      "order": null
+    },
+    {
       "id": "O5nvZjxpCjuAFHwuIVIg",
       "bus": "A5123",
       "desc": "Aria condizionata insufficiente",
@@ -2722,7 +2749,8 @@
         "2026-05-25",
         "2026-05-26",
         "2026-07-11",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-11-28"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -3560,6 +3588,20 @@
       "order": null
     },
     {
+      "id": "aVOeIWmC3ywdBAk0JIah",
+      "bus": "A5119",
+      "desc": "Spia rossa gomme",
+      "date": [
+        "2026-11-23"
+      ],
+      "stato": "aperta",
+      "pregressa": true,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-11-28T15:50:52.773Z",
+      "order": null
+    },
+    {
       "id": "aiASxkQy6WplTZBuzrfN",
       "bus": "A5119",
       "desc": "Forti rumori nella cabina autista",
@@ -3726,7 +3768,7 @@
       "desc": "Controllare gomma post esterna lato sx",
       "date": [],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-11-15T11:58:59.602Z",
@@ -5612,7 +5654,8 @@
         "2026-11-18",
         "2026-11-25",
         "2026-11-26",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-11-28"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -5854,7 +5897,8 @@
         "2026-11-26",
         "2026-11-26",
         "2026-11-26",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-11-28"
       ],
       "stato": "aperta",
       "pregressa": false,
