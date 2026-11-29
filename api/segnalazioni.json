@@ -1,5 +1,5 @@
 {
-  "aggiornatoIl": "2026-11-29T11:00:53.546Z",
+  "aggiornatoIl": "2026-11-29T19:09:25.772Z",
   "numeroSegnalazioni": 352,
   "segnalazioni": [
     {
@@ -872,6 +872,20 @@
       "order": null
     },
     {
+      "id": "8F1yBwsT5BawQ5FcDwba",
+      "bus": "A5155",
+      "desc": "Fendinebbia dx",
+      "date": [
+        "2026-11-29"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-11-29T18:27:52.582Z",
+      "order": null
+    },
+    {
       "id": "8GXW7LoX3Nt0H6mEfUIJ",
       "bus": "A5123",
       "desc": "Indicatore di direzione laterale sx fuori servizio",
@@ -1117,7 +1131,11 @@
       "bus": "A5155",
       "desc": "Spia rossa gomme",
       "date": [
-        "2026-10-29"
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-04",
+        "2026-11-18",
+        "2026-11-19"
       ],
       "stato": "aperta",
       "pregressa": true,
@@ -4044,7 +4062,7 @@
         "2026-10-30"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-10-29T20:41:32.172Z",
@@ -4641,18 +4659,6 @@
       "urgente": false,
       "createdAt": "2026-08-16T19:48:22.897Z",
       "order": 1
-    },
-    {
-      "id": "kuWas5cjH0FQnGsBdo1V",
-      "bus": "A4148",
-      "desc": "Aria fredda da sbrinatore riscaldamento",
-      "date": [],
-      "stato": "aperta",
-      "pregressa": false,
-      "standby": false,
-      "urgente": false,
-      "createdAt": "2026-11-25T17:17:20.877Z",
-      "order": null
     },
     {
       "id": "kycle2FeahlAIkAum6J9",
