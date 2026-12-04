@@ -1,6 +1,6 @@
 {
-  "aggiornatoIl": "2026-12-04T08:15:50.786Z",
-  "numeroSegnalazioni": 353,
+  "aggiornatoIl": "2026-12-04T17:08:07.510Z",
+  "numeroSegnalazioni": 355,
   "segnalazioni": [
     {
       "id": "0cYEr5uo7sRHBgS3OJiH",
@@ -619,7 +619,8 @@
       "bus": "A5119",
       "desc": "Spia anomalia motore",
       "date": [
-        "2026-11-28"
+        "2026-11-28",
+        "2026-12-02"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -1363,6 +1364,20 @@
       "order": 2
     },
     {
+      "id": "D9dRwvSl7KNjqu99ncrR",
+      "bus": "B5037",
+      "desc": "Malfunzionamento plurimus",
+      "date": [
+        "2026-12-03"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-04T12:45:01.314Z",
+      "order": null
+    },
+    {
       "id": "DBkJ2z756E72wEV75y3S",
       "bus": "K2092",
       "desc": "Malfunzionamento webasto",
@@ -1525,7 +1540,8 @@
       "date": [
         "2026-09-12",
         "2026-09-12",
-        "2026-09-13"
+        "2026-09-13",
+        "2026-12-02"
       ],
       "stato": "aperta",
       "pregressa": true,
@@ -2865,6 +2881,20 @@
       "urgente": false,
       "createdAt": "2026-07-09T16:49:53.486Z",
       "order": 0
+    },
+    {
+      "id": "Sdz8fgnffdxiPbe4b9Qw",
+      "bus": "B5037",
+      "desc": "Aria fredda da sbrinatore e riscaldamento",
+      "date": [
+        "2026-12-03"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-04T12:44:30.747Z",
+      "order": null
     },
     {
       "id": "SuxTwv2SA5JVJr5CIW1f",
@@ -5682,7 +5712,8 @@
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
-        "2026-11-28"
+        "2026-11-28",
+        "2026-12-02"
       ],
       "stato": "aperta",
       "pregressa": false,
