@@ -1,6 +1,6 @@
 {
-  "aggiornatoIl": "2026-12-04T17:08:07.510Z",
-  "numeroSegnalazioni": 355,
+  "aggiornatoIl": "2026-12-04T23:55:10.870Z",
+  "numeroSegnalazioni": 358,
   "segnalazioni": [
     {
       "id": "0cYEr5uo7sRHBgS3OJiH",
@@ -380,7 +380,7 @@
         "2026-10-12"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-07-13T10:16:57.068Z",
@@ -1375,6 +1375,20 @@
       "standby": false,
       "urgente": false,
       "createdAt": "2026-12-04T12:45:01.314Z",
+      "order": null
+    },
+    {
+      "id": "DAZewOReE926hwrhAIFX",
+      "bus": "A5063",
+      "desc": "In fase di chiusura la porta ant si riapre",
+      "date": [
+        "2026-12-04"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-04T20:45:40.985Z",
       "order": null
     },
     {
@@ -2788,6 +2802,20 @@
       "order": null
     },
     {
+      "id": "RpEF6ZJDRgxEn23wy1fk",
+      "bus": "A5120",
+      "desc": "Spia rossa gomme",
+      "date": [
+        "2026-12-03"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-04T20:43:29.574Z",
+      "order": null
+    },
+    {
       "id": "RrZvHQLdbAaAfN3rea4U",
       "bus": "K1104",
       "desc": "Plurimus fuori servizio",
@@ -3212,7 +3240,7 @@
         "2026-11-02"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-11-01T14:54:17.703Z",
@@ -3661,7 +3689,8 @@
       "desc": "Spia rossa gomme",
       "date": [
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-04"
       ],
       "stato": "aperta",
       "pregressa": true,
@@ -4806,6 +4835,21 @@
       "order": null
     },
     {
+      "id": "lKuh2yckricyJzlJBq1l",
+      "bus": "A4190",
+      "desc": "Spia anomalia motore",
+      "date": [
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-04T20:42:52.659Z",
+      "order": null
+    },
+    {
       "id": "ldrVnKIG29Brvbwqe9w5",
       "bus": "L2917",
       "desc": "Entrambe le luci di posizioni anteriori sono fuori servizio",
@@ -5053,7 +5097,7 @@
         "2026-10-13"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-09-28T17:40:03.156Z",
@@ -5713,7 +5757,8 @@
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-04"
       ],
       "stato": "aperta",
       "pregressa": false,
