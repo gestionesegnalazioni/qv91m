@@ -1,6 +1,6 @@
 {
-  "aggiornatoIl": "2026-12-05T15:57:36.471Z",
-  "numeroSegnalazioni": 358,
+  "aggiornatoIl": "2026-12-05T22:39:56.633Z",
+  "numeroSegnalazioni": 360,
   "segnalazioni": [
     {
       "id": "0cYEr5uo7sRHBgS3OJiH",
@@ -1985,6 +1985,20 @@
       "standby": false,
       "urgente": false,
       "createdAt": "2026-10-25T16:03:06.055Z",
+      "order": null
+    },
+    {
+      "id": "Km5onGx09YgOQMMlRxQK",
+      "bus": "A5064",
+      "desc": "Malfunzionamento chiusura porta ant",
+      "date": [
+        "2026-12-05"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-05T18:38:05.255Z",
       "order": null
     },
     {
@@ -4719,7 +4733,7 @@
         "2026-06-16"
       ],
       "stato": "aperta",
-      "pregressa": true,
+      "pregressa": false,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-07-01T18:37:20.738Z",
@@ -5721,6 +5735,20 @@
       "standby": false,
       "urgente": false,
       "createdAt": "2026-11-08T19:41:16.043Z",
+      "order": null
+    },
+    {
+      "id": "u3TX0i4B56GTcXswfpMn",
+      "bus": "A5058",
+      "desc": "Tirando il manettino segnala anomalia freno di stazionamento accompagnato da forte segnale acustico",
+      "date": [
+        "2026-12-05"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-05T18:40:28.920Z",
       "order": null
     },
     {
