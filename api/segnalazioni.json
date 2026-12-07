@@ -1,5 +1,5 @@
 {
-  "aggiornatoIl": "2026-12-06T20:53:16.667Z",
+  "aggiornatoIl": "2026-12-07T02:15:11.299Z",
   "numeroSegnalazioni": 360,
   "segnalazioni": [
     {
@@ -712,7 +712,9 @@
       "bus": "A5115",
       "desc": "Plurimus fuori servizio",
       "date": [
-        "2026-12-01"
+        "2026-11-27",
+        "2026-12-01",
+        "2026-12-04"
       ],
       "stato": "aperta",
       "pregressa": false,
