@@ -1,6 +1,6 @@
 {
-  "aggiornatoIl": "2026-12-10T10:39:14.240Z",
-  "numeroSegnalazioni": 360,
+  "aggiornatoIl": "2026-12-11T03:53:09.847Z",
+  "numeroSegnalazioni": 366,
   "segnalazioni": [
     {
       "id": "0cYEr5uo7sRHBgS3OJiH",
@@ -347,7 +347,7 @@
         "2026-11-24"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-11-25T16:48:23.365Z",
@@ -478,6 +478,20 @@
       "order": null
     },
     {
+      "id": "4fxbBNgOlfJE8cuJ0Sws",
+      "bus": "K2130",
+      "desc": "Regolazione volante fuori servizio",
+      "date": [
+        "2026-12-09"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-10T23:19:12.345Z",
+      "order": null
+    },
+    {
       "id": "4lgc1BdP4V3i49CvxCxH",
       "bus": "K2130",
       "desc": "Specchio retrovisore dx non tiene la posizione",
@@ -486,7 +500,7 @@
         "2026-10-14"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-09-07T17:29:16.565Z",
@@ -713,11 +727,13 @@
       "desc": "Plurimus fuori servizio",
       "date": [
         "2026-11-27",
+        "2026-11-27",
         "2026-12-01",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-07"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-12-01T20:07:59.376Z",
@@ -1342,7 +1358,7 @@
         "2026-10-31"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-11-01T14:47:04.881Z",
@@ -1391,6 +1407,20 @@
       "standby": false,
       "urgente": false,
       "createdAt": "2026-12-04T20:45:40.985Z",
+      "order": null
+    },
+    {
+      "id": "DBCTyucRZVPZqbWQ6SzR",
+      "bus": "A4098",
+      "desc": "Riscaldamento fuori servizio",
+      "date": [
+        "2026-12-10"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-10T23:27:59.411Z",
       "order": null
     },
     {
@@ -1540,7 +1570,8 @@
         "2026-11-10",
         "2026-11-20",
         "2026-11-21",
-        "2026-11-24"
+        "2026-11-24",
+        "2026-12-09"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -1636,7 +1667,8 @@
       "desc": "Entrambi i retrovisori non si regolano",
       "date": [
         "2026-07-18",
-        "2026-10-31"
+        "2026-10-31",
+        "2026-12-09"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -2037,6 +2069,20 @@
       "order": null
     },
     {
+      "id": "LEvCWL5Rr8QL4pZuJG3l",
+      "bus": "A2053",
+      "desc": "Selettore regolazione retrovisori rotto",
+      "date": [
+        "2026-12-07"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-10T23:16:22.084Z",
+      "order": null
+    },
+    {
       "id": "LnGxYqmXGirkoqvN5tbJ",
       "bus": "A5154",
       "desc": "Porta centrale sfrenata",
@@ -2290,7 +2336,8 @@
       "bus": "A5115",
       "desc": "Anomalia sistema frenante",
       "date": [
-        "2026-08-01"
+        "2026-08-01",
+        "2026-11-27"
       ],
       "stato": "aperta",
       "pregressa": true,
@@ -2850,7 +2897,8 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-05",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-10"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -3349,6 +3397,20 @@
       "order": null
     },
     {
+      "id": "Xm9nMivLuIdzIYsZxCJL",
+      "bus": "A5124",
+      "desc": "Fendinebbia dx fuori servizio",
+      "date": [
+        "2026-12-09"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-10T23:22:39.195Z",
+      "order": null
+    },
+    {
       "id": "XmJUEpCjEbBVnK8QBHZr",
       "bus": "A5137",
       "desc": "Retrovisore dx nn si regola lateralmente",
@@ -3425,7 +3487,7 @@
         "2026-11-23"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-11-17T15:51:35.629Z",
@@ -3769,7 +3831,7 @@
         "2026-10-26"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-10-26T16:47:48.094Z",
@@ -4731,6 +4793,20 @@
       "order": null
     },
     {
+      "id": "khyHJ4GE8dA2cedx6BZd",
+      "bus": "K1104",
+      "desc": "Spia controllo olio",
+      "date": [
+        "2026-12-10"
+      ],
+      "stato": "aperta",
+      "pregressa": true,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-10T23:24:30.548Z",
+      "order": null
+    },
+    {
       "id": "kqWBOiIdhRQTVOXDudu3",
       "bus": "A5064",
       "desc": "Avvisatore acustico di pericolo quando si aziona il manettino",
@@ -5441,7 +5517,7 @@
         "2026-10-26"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-09-01T10:21:28.910Z",
@@ -5792,7 +5868,8 @@
         "2026-11-27",
         "2026-11-28",
         "2026-12-02",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-10"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -5933,6 +6010,20 @@
       "order": null
     },
     {
+      "id": "wptzDTRo52WFHrUQfuEA",
+      "bus": "K1130",
+      "desc": "Dispositivo sul parabrezza limita la visibilità",
+      "date": [
+        "2026-12-10"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-10T23:26:40.165Z",
+      "order": null
+    },
+    {
       "id": "x8PRNH6DVzJvR4DSVNoF",
       "bus": "A4098",
       "desc": "Forti rumori nell’abitacolo",
@@ -6037,6 +6128,8 @@
         "2026-11-27",
         "2026-11-28",
         "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
         "2026-12-09",
         "2026-12-09"
       ],
@@ -6331,7 +6424,7 @@
         "2026-09-28"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-09-19T19:17:39.582Z",
