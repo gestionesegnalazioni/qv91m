@@ -1,5 +1,5 @@
 {
-  "aggiornatoIl": "2026-12-11T20:27:37.176Z",
+  "aggiornatoIl": "2026-12-12T10:42:37.208Z",
   "numeroSegnalazioni": 366,
   "segnalazioni": [
     {
@@ -1271,7 +1271,8 @@
         "2026-10-19",
         "2026-10-21",
         "2026-11-06",
-        "2026-11-19"
+        "2026-11-19",
+        "2026-12-11"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -1400,7 +1401,8 @@
       "bus": "A5063",
       "desc": "In fase di chiusura la porta ant si riapre",
       "date": [
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-11"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -6131,7 +6133,8 @@
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-11"
       ],
       "stato": "aperta",
       "pregressa": false,
