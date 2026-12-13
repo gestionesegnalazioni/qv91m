@@ -1,6 +1,6 @@
 {
-  "aggiornatoIl": "2026-12-12T10:42:37.208Z",
-  "numeroSegnalazioni": 366,
+  "aggiornatoIl": "2026-12-13T02:22:41.826Z",
+  "numeroSegnalazioni": 367,
   "segnalazioni": [
     {
       "id": "0cYEr5uo7sRHBgS3OJiH",
@@ -637,7 +637,7 @@
         "2026-12-02"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-11-28T15:50:39.987Z",
@@ -1481,6 +1481,20 @@
       "standby": false,
       "urgente": false,
       "createdAt": "2026-08-25T18:46:17.691Z",
+      "order": null
+    },
+    {
+      "id": "EG5385aJEYlgA9jawdOJ",
+      "bus": "A5119",
+      "desc": "Aria calda non funzionante",
+      "date": [
+        "2026-12-12"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-12T20:42:43.530Z",
       "order": null
     },
     {
