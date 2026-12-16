@@ -1,6 +1,6 @@
 {
-  "aggiornatoIl": "2026-12-16T09:52:54.359Z",
-  "numeroSegnalazioni": 369,
+  "aggiornatoIl": "2026-12-16T19:46:01.412Z",
+  "numeroSegnalazioni": 370,
   "segnalazioni": [
     {
       "id": "0cYEr5uo7sRHBgS3OJiH",
@@ -5566,6 +5566,18 @@
       "standby": false,
       "urgente": false,
       "createdAt": "2026-09-01T10:21:28.910Z",
+      "order": null
+    },
+    {
+      "id": "qZ4YDLFJMe6J8J27UNnv",
+      "bus": "A2053",
+      "desc": "Verificare aria calda",
+      "date": [],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-16T10:05:12.621Z",
       "order": null
     },
     {
