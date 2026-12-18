@@ -1,6 +1,6 @@
 {
-  "aggiornatoIl": "2026-12-18T14:54:16.538Z",
-  "numeroSegnalazioni": 379,
+  "aggiornatoIl": "2026-12-18T23:02:33.895Z",
+  "numeroSegnalazioni": 383,
   "segnalazioni": [
     {
       "id": "0cYEr5uo7sRHBgS3OJiH",
@@ -940,7 +940,8 @@
       "bus": "A5155",
       "desc": "Fendinebbia dx",
       "date": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-18"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -1026,6 +1027,20 @@
       "order": null
     },
     {
+      "id": "8lfkmPHiUKxPWhbpY1pH",
+      "bus": "K1130",
+      "desc": "Pressione gomme",
+      "date": [
+        "2026-12-18"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-18T22:44:30.203Z",
+      "order": null
+    },
+    {
       "id": "9Ff7YtVnWWtjrkJT2hnu",
       "bus": "K1130",
       "desc": "Hill holder non disponibile",
@@ -1034,7 +1049,7 @@
         "2026-11-03"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-11-02T23:37:30.839Z",
@@ -1213,10 +1228,11 @@
         "2026-10-30",
         "2026-11-04",
         "2026-11-18",
-        "2026-11-19"
+        "2026-11-19",
+        "2026-12-18"
       ],
       "stato": "aperta",
-      "pregressa": true,
+      "pregressa": false,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-10-29T20:37:17.892Z",
@@ -1816,6 +1832,20 @@
       "order": null
     },
     {
+      "id": "I49OAQ1PaD8wO6fXePl6",
+      "bus": "K1130",
+      "desc": "Porta ant non si apre",
+      "date": [
+        "2026-12-18"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-18T22:45:15.997Z",
+      "order": null
+    },
+    {
       "id": "I4VYsY1ZhSw9oCTGmP0w",
       "bus": "K3142",
       "desc": "Spia rossa freni EBS e antislittamento",
@@ -1855,7 +1885,7 @@
         "2026-11-03"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-09-08T17:40:46.685Z",
@@ -4020,6 +4050,20 @@
       "order": 1
     },
     {
+      "id": "bTsGBOQWZ54aT3ZL05A6",
+      "bus": "K1130",
+      "desc": "Spia motore e mezzo in protezione",
+      "date": [
+        "2026-12-18"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-18T22:45:44.063Z",
+      "order": null
+    },
+    {
       "id": "bixGlNzUwk9eshQZNHpB",
       "bus": "K4121",
       "desc": "Spia ABS",
@@ -4374,7 +4418,8 @@
       "desc": "Anomalia cambio",
       "date": [
         "2026-11-02",
-        "2026-11-03"
+        "2026-11-03",
+        "2026-12-18"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -5277,7 +5322,8 @@
       "desc": "Spia AEBS",
       "date": [
         "2026-11-02",
-        "2026-11-03"
+        "2026-11-03",
+        "2026-12-18"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -5298,6 +5344,21 @@
       "standby": false,
       "urgente": false,
       "createdAt": "2026-10-18T07:02:35.072Z",
+      "order": null
+    },
+    {
+      "id": "nmj1f3DplHRmhUiUde9H",
+      "bus": "K1105",
+      "desc": "Infiltrazioni dal parabrezza",
+      "date": [
+        "2026-12-18",
+        "2026-12-18"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-18T19:29:15.225Z",
       "order": null
     },
     {
@@ -6168,6 +6229,8 @@
       "bus": "K1130",
       "desc": "Dispositivo sul parabrezza limita la visibilità",
       "date": [
+        "2026-12-09",
+        "2026-12-10",
         "2026-12-10"
       ],
       "stato": "aperta",
