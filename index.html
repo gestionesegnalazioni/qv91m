@@ -6,8 +6,8 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<meta name="app-version" content="9.78">
-<title>Gestione Bus v9.78</title>
+<meta name="app-version" content="9.79">
+<title>Gestione Bus v9.79</title>
 <link rel="icon" type="image/svg+xml" href="icon.svg?v=920">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon-v889.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -5400,17 +5400,36 @@ window.saveSegnalazione = async function() {
     await registraModifica(esistente?.bus || currentBusForModal, 'Anomalia modificata', dettaglio);
     showToast('Segnalazione aggiornata');
   } else {
-    await addDoc(collection(db, 'segnalazioni'), {
-      bus:currentBusForModal,
+    const mat = currentBusForModal;
+    const nuovaSegnalazione = {
+      bus:mat,
       desc,
       stato:'aperta',
       pregressa:false,
       standby:false,
       note:'',
       createdAt:new Date().toISOString()
-    });
-    await registraModifica(currentBusForModal, 'Nuova anomalia', 'Anomalia: ' + desc);
+    };
+    const nuova = await addDoc(collection(db, 'segnalazioni'), nuovaSegnalazione);
+    await registraModifica(mat, 'Nuova anomalia', 'Anomalia: ' + desc);
     showToast('Segnalazione salvata');
+    closeModal();
+
+    if (selectedBus === mat) {
+      // Mantieni aperta la nuova scheda anche quando Firebase aggiorna l'elenco.
+      if (!segnalazioni.some(s => s.id === nuova.id)) {
+        segnalazioni.push({ id:nuova.id, ...nuovaSegnalazione });
+      }
+      openSegIds.add(nuova.id);
+      activeDateSegId = nuova.id;
+      showBusDetail(mat);
+      requestAnimationFrame(() => {
+        if (selectedBus === mat) {
+          document.getElementById('seg-' + nuova.id)?.scrollIntoView({ block:'nearest' });
+        }
+      });
+    }
+    return;
   }
 
   closeModal();
