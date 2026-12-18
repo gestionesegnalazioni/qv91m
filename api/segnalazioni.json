@@ -1,6 +1,6 @@
 {
-  "aggiornatoIl": "2026-12-18T07:59:31.326Z",
-  "numeroSegnalazioni": 376,
+  "aggiornatoIl": "2026-12-18T14:54:16.538Z",
+  "numeroSegnalazioni": 379,
   "segnalazioni": [
     {
       "id": "0cYEr5uo7sRHBgS3OJiH",
@@ -291,7 +291,7 @@
         "2026-08-23"
       ],
       "stato": "aperta",
-      "pregressa": true,
+      "pregressa": false,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-08-28T15:56:52.142Z",
@@ -371,6 +371,20 @@
       "standby": false,
       "urgente": false,
       "createdAt": "2026-08-02T15:30:48.111Z",
+      "order": null
+    },
+    {
+      "id": "3q6EIH4Tgf9nBLNSxvWr",
+      "bus": "K2096",
+      "desc": "Spia gas di scarico",
+      "date": [
+        "2026-12-17"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-18T13:51:47.214Z",
       "order": null
     },
     {
@@ -1445,10 +1459,11 @@
       "bus": "A4098",
       "desc": "Riscaldamento fuori servizio",
       "date": [
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-18"
       ],
       "stato": "aperta",
-      "pregressa": true,
+      "pregressa": false,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-12-10T23:27:59.411Z",
@@ -1520,7 +1535,7 @@
         "2026-12-12"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-12-12T20:42:43.530Z",
@@ -1534,7 +1549,8 @@
         "2025-10-01",
         "2026-01-19",
         "2026-11-25",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-17"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -2870,7 +2886,7 @@
         "2026-11-27"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-11-27T22:03:55.449Z",
@@ -2976,7 +2992,8 @@
         "2026-12-03",
         "2026-12-05",
         "2026-12-07",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-17"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -3866,13 +3883,26 @@
         "2026-11-23",
         "2026-11-30",
         "2026-12-04",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-17"
       ],
       "stato": "aperta",
       "pregressa": false,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-11-28T15:50:52.773Z",
+      "order": null
+    },
+    {
+      "id": "agleZbGDdrms6Sbse4VC",
+      "bus": "K1098",
+      "desc": "Gas di scarico nell’abitacolo",
+      "date": [],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-18T08:07:52.267Z",
       "order": null
     },
     {
@@ -5733,10 +5763,11 @@
         "2026-01-19",
         "2026-08-16",
         "2026-08-23",
-        "2026-08-23"
+        "2026-08-23",
+        "2026-12-17"
       ],
       "stato": "aperta",
-      "pregressa": true,
+      "pregressa": false,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-08-28T15:56:12.157Z",
@@ -5994,7 +6025,7 @@
         "2026-12-10"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-11-18T17:43:57.736Z",
@@ -6422,6 +6453,20 @@
       "standby": false,
       "urgente": false,
       "createdAt": "2026-11-03T21:02:01.198Z",
+      "order": null
+    },
+    {
+      "id": "yT58gK1LJMcy9YmCAhYt",
+      "bus": "K2096",
+      "desc": "Spia anomalia motore",
+      "date": [
+        "2026-12-17"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-18T13:51:21.250Z",
       "order": null
     },
     {
