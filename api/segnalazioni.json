@@ -1,6 +1,6 @@
 {
-  "aggiornatoIl": "2026-12-19T07:45:17.408Z",
-  "numeroSegnalazioni": 383,
+  "aggiornatoIl": "2026-12-19T13:38:27.383Z",
+  "numeroSegnalazioni": 386,
   "segnalazioni": [
     {
       "id": "0cYEr5uo7sRHBgS3OJiH",
@@ -1331,7 +1331,8 @@
         "2026-10-21",
         "2026-11-06",
         "2026-11-19",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-19"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -1479,7 +1480,7 @@
         "2026-12-18"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-12-10T23:27:59.411Z",
@@ -2416,10 +2417,24 @@
         "2026-11-18"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-11-18T17:45:40.207Z",
+      "order": null
+    },
+    {
+      "id": "MvsqHEdwDIh1aBYyX58V",
+      "bus": "K2096",
+      "desc": "Inclinazione sedile autista fuori servizio",
+      "date": [
+        "2026-12-19"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-19T13:28:04.689Z",
       "order": null
     },
     {
@@ -2503,7 +2518,7 @@
         "2026-12-01"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-11-28T10:27:12.320Z",
@@ -3026,7 +3041,7 @@
         "2026-12-17"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-11-27T21:54:05.623Z",
@@ -3924,6 +3939,20 @@
       "order": null
     },
     {
+      "id": "af0pkk5zS53z6CvQC3WZ",
+      "bus": "K1104",
+      "desc": "Spia EDC",
+      "date": [
+        "2026-12-19"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-19T11:47:21.560Z",
+      "order": null
+    },
+    {
       "id": "agleZbGDdrms6Sbse4VC",
       "bus": "K1098",
       "desc": "Gas di scarico nell’abitacolo",
@@ -4255,7 +4284,7 @@
         "2026-11-19"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-10-02T16:45:11.282Z",
@@ -4683,7 +4712,8 @@
       "bus": "K1104",
       "desc": "AVM si riavvia continuamente",
       "date": [
-        "2026-11-24"
+        "2026-11-24",
+        "2026-12-19"
       ],
       "stato": "aperta",
       "pregressa": true,
@@ -6003,6 +6033,20 @@
       "order": null
     },
     {
+      "id": "tpd3K6creydDso1m72T9",
+      "bus": "A5154",
+      "desc": "Plurimus fuori servizio",
+      "date": [
+        "2026-12-19"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-19T11:46:42.357Z",
+      "order": null
+    },
+    {
       "id": "tvU4U2yn9aAL9qUnnmyZ",
       "bus": "A4149",
       "desc": "Malfunzionamento impianto di climatizzazione",
@@ -6349,7 +6393,8 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-09",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-19"
       ],
       "stato": "aperta",
       "pregressa": false,
