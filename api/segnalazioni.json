@@ -1,6 +1,6 @@
 {
-  "aggiornatoIl": "2026-12-19T21:00:43.760Z",
-  "numeroSegnalazioni": 386,
+  "aggiornatoIl": "2026-12-19T23:50:08.728Z",
+  "numeroSegnalazioni": 390,
   "segnalazioni": [
     {
       "id": "0cYEr5uo7sRHBgS3OJiH",
@@ -1865,6 +1865,20 @@
       "urgente": true,
       "createdAt": "2026-07-31T17:02:30.022Z",
       "order": 0
+    },
+    {
+      "id": "I93SvGZ7trChpL39ztry",
+      "bus": "A5060",
+      "desc": "Manettino suona",
+      "date": [
+        "2026-12-19"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-19T22:39:26.286Z",
+      "order": null
     },
     {
       "id": "IAwhco9l7rrT4HOsWSFB",
@@ -5177,6 +5191,21 @@
       "order": null
     },
     {
+      "id": "loJiqogGdqZgYckp9coa",
+      "bus": "A5137",
+      "desc": "Anta porta centrale",
+      "date": [
+        "2026-12-18",
+        "2026-12-19"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-19T22:38:25.772Z",
+      "order": null
+    },
+    {
       "id": "lzEJsfZmOSQsV7wGUS2v",
       "bus": "A5045",
       "desc": "Aria fredda da riscaldamento e sbrinatore",
@@ -6569,6 +6598,18 @@
       "order": null
     },
     {
+      "id": "yPHLV0UqrDEjC0JtIyG3",
+      "bus": "A3056",
+      "desc": "Chiusura serbatoio carburante",
+      "date": [],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-19T22:40:12.920Z",
+      "order": null
+    },
+    {
       "id": "yT58gK1LJMcy9YmCAhYt",
       "bus": "K2096",
       "desc": "Spia anomalia motore",
@@ -6693,6 +6734,21 @@
       "standby": false,
       "urgente": false,
       "createdAt": "2026-08-23T17:25:01.155Z",
+      "order": null
+    },
+    {
+      "id": "yymFIrc7yHeAMf2PmJzt",
+      "bus": "K3139",
+      "desc": "Non viene aria calda",
+      "date": [
+        "2026-11-14",
+        "2026-12-19"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-19T22:37:24.693Z",
       "order": null
     },
     {
