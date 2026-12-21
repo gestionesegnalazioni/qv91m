@@ -1,5 +1,5 @@
 {
-  "aggiornatoIl": "2026-12-20T22:19:22.368Z",
+  "aggiornatoIl": "2026-12-21T01:23:40.228Z",
   "numeroSegnalazioni": 391,
   "segnalazioni": [
     {
@@ -2934,7 +2934,8 @@
         "2026-11-17",
         "2026-11-17",
         "2026-11-18",
-        "2026-11-19"
+        "2026-11-19",
+        "2026-12-20"
       ],
       "stato": "aperta",
       "pregressa": true,
@@ -3252,7 +3253,7 @@
         "2026-12-16"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-12-16T21:18:35.551Z",
@@ -4004,6 +4005,8 @@
       "bus": "A5119",
       "desc": "Fungo di emergenza rotto",
       "date": [
+        "2026-06-07",
+        "2026-09-29",
         "2026-12-20"
       ],
       "stato": "aperta",
@@ -6447,7 +6450,8 @@
         "2026-12-09",
         "2026-12-09",
         "2026-12-11",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-20"
       ],
       "stato": "aperta",
       "pregressa": false,
