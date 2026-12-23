@@ -1,6 +1,6 @@
 {
-  "aggiornatoIl": "2026-12-23T03:31:39.130Z",
-  "numeroSegnalazioni": 391,
+  "aggiornatoIl": "2026-12-23T10:49:36.961Z",
+  "numeroSegnalazioni": 397,
   "segnalazioni": [
     {
       "id": "0cYEr5uo7sRHBgS3OJiH",
@@ -378,7 +378,8 @@
       "bus": "K2096",
       "desc": "Spia gas di scarico",
       "date": [
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-23"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -1573,7 +1574,8 @@
         "2026-01-19",
         "2026-11-25",
         "2026-11-27",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-23"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -1936,7 +1938,8 @@
         "2026-11-12",
         "2026-11-14",
         "2026-11-15",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-23"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -2013,6 +2016,20 @@
       "standby": false,
       "urgente": false,
       "createdAt": "2026-07-02T17:58:52.486Z",
+      "order": null
+    },
+    {
+      "id": "JXOKTtXkls0xrkCvY9sc",
+      "bus": "B5043",
+      "desc": "Spia Rossa ABS",
+      "date": [
+        "2026-12-22"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-23T10:32:53.763Z",
       "order": null
     },
     {
@@ -2103,6 +2120,20 @@
       "order": null
     },
     {
+      "id": "KV1xLd0nW3tnnjXrnfIw",
+      "bus": "K1105",
+      "desc": "Aria tiepida dallo sbrinatore",
+      "date": [
+        "2026-12-23"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-23T10:36:08.428Z",
+      "order": null
+    },
+    {
       "id": "KYOBKYNjTidxGdBTHxA6",
       "bus": "A5154",
       "desc": "Freccia lat dx",
@@ -2157,7 +2188,7 @@
         "2026-12-05"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-12-05T18:38:05.255Z",
@@ -2201,7 +2232,8 @@
       "bus": "A2053",
       "desc": "Selettore regolazione retrovisori rotto",
       "date": [
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-22"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -2458,6 +2490,20 @@
       "order": null
     },
     {
+      "id": "MwDXhLVweTSKqsKXyy1j",
+      "bus": "K2096",
+      "desc": "Scalino porta ant",
+      "date": [
+        "2026-12-23"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-23T10:37:43.625Z",
+      "order": null
+    },
+    {
       "id": "MyulHsGufTgem8Effz0j",
       "bus": "A5154",
       "desc": "Pulsante sbrinatore serpentine non funzionante",
@@ -2701,6 +2747,20 @@
       "standby": false,
       "urgente": false,
       "createdAt": "2026-08-23T14:43:23.526Z",
+      "order": null
+    },
+    {
+      "id": "PaYV9YPwm1QP0ZxaukEH",
+      "bus": "A5059",
+      "desc": "Alert button",
+      "date": [
+        "2026-12-16"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-23T10:27:43.835Z",
       "order": null
     },
     {
@@ -5068,7 +5128,7 @@
         "2026-06-16"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-07-01T18:37:20.738Z",
@@ -5210,6 +5270,23 @@
       "standby": false,
       "urgente": false,
       "createdAt": "2026-09-25T16:25:10.774Z",
+      "order": null
+    },
+    {
+      "id": "lo9x7q8SNABWTC6pu7Bg",
+      "bus": "A5059",
+      "desc": "Malfunzionamento obliteratrice",
+      "date": [
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-21",
+        "2026-12-21"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-23T10:26:46.406Z",
       "order": null
     },
     {
@@ -5810,18 +5887,6 @@
       "order": null
     },
     {
-      "id": "qZ4YDLFJMe6J8J27UNnv",
-      "bus": "A2053",
-      "desc": "Verificare aria calda",
-      "date": [],
-      "stato": "aperta",
-      "pregressa": false,
-      "standby": false,
-      "urgente": false,
-      "createdAt": "2026-12-16T10:05:12.621Z",
-      "order": null
-    },
-    {
       "id": "qfstmpnNfSKmbShWI05b",
       "bus": "A5064",
       "desc": "Spia motore",
@@ -5829,7 +5894,7 @@
         "2026-11-02"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-11-02T23:32:19.807Z",
@@ -5920,6 +5985,21 @@
       "order": null
     },
     {
+      "id": "rhQCEY0qcRWL0n4Q4tMK",
+      "bus": "A5064",
+      "desc": "AVM spenta",
+      "date": [
+        "2026-12-21",
+        "2026-12-22"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-23T10:29:16.113Z",
+      "order": null
+    },
+    {
       "id": "riInLJbcgh1G72xktWWg",
       "bus": "K3122",
       "desc": "Maniglie finestrino scollate",
@@ -6002,7 +6082,7 @@
         "2026-11-18"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-10-11T07:10:52.074Z",
@@ -6299,6 +6379,20 @@
       "order": null
     },
     {
+      "id": "wDCDP15i4kAek5MC2Qzg",
+      "bus": "B5043",
+      "desc": "Frenata brusca",
+      "date": [
+        "2026-12-22"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-23T10:33:08.004Z",
+      "order": null
+    },
+    {
       "id": "woRqaAFc4uevkSsWFE2L",
       "bus": "A4188",
       "desc": "Problemi apertura porta ant",
@@ -6565,7 +6659,8 @@
       "bus": "A2053",
       "desc": "Riscaldamento",
       "date": [
-        "2026-10-26"
+        "2026-10-26",
+        "2026-12-22"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -6637,7 +6732,8 @@
       "bus": "K2096",
       "desc": "Spia anomalia motore",
       "date": [
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-23"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -6663,9 +6759,12 @@
     {
       "id": "yYryn04ZP7q7Ev5JLnzB",
       "bus": "K2093",
-      "desc": "Manca tendina parasole laterale",
+      "desc": "Manca tendina parasole",
       "date": [
-        "2026-12-14"
+        "2025-11-11",
+        "2026-12-14",
+        "2026-12-21",
+        "2026-12-21"
       ],
       "stato": "aperta",
       "pregressa": false,
