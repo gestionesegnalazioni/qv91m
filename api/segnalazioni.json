@@ -1,5 +1,5 @@
 {
-  "aggiornatoIl": "2026-12-24T02:43:49.185Z",
+  "aggiornatoIl": "2026-12-24T09:29:25.029Z",
   "numeroSegnalazioni": 397,
   "segnalazioni": [
     {
@@ -6761,10 +6761,10 @@
       "bus": "K2093",
       "desc": "Manca tendina parasole",
       "date": [
-        "2025-11-11",
         "2026-12-14",
         "2026-12-21",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-24"
       ],
       "stato": "aperta",
       "pregressa": false,
