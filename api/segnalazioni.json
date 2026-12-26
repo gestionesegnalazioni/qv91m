@@ -1,6 +1,6 @@
 {
-  "aggiornatoIl": "2026-12-26T07:29:33.010Z",
-  "numeroSegnalazioni": 397,
+  "aggiornatoIl": "2026-12-26T14:24:57.157Z",
+  "numeroSegnalazioni": 400,
   "segnalazioni": [
     {
       "id": "0cYEr5uo7sRHBgS3OJiH",
@@ -101,6 +101,20 @@
       "standby": false,
       "urgente": false,
       "createdAt": "2026-11-17T15:44:20.120Z",
+      "order": null
+    },
+    {
+      "id": "1eynvs22klMJzMQ4fNUH",
+      "bus": "K1098",
+      "desc": "Spia antislittamento",
+      "date": [
+        "2026-12-24"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-26T08:45:16.616Z",
       "order": null
     },
     {
@@ -303,7 +317,8 @@
       "desc": "Fendinebbia ant dx",
       "date": [
         "2026-11-20",
-        "2026-11-21"
+        "2026-11-21",
+        "2026-12-24"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -1659,7 +1674,8 @@
         "2026-11-20",
         "2026-11-21",
         "2026-11-24",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-24"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -1676,10 +1692,11 @@
         "2026-09-12",
         "2026-09-12",
         "2026-09-13",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-24"
       ],
       "stato": "aperta",
-      "pregressa": true,
+      "pregressa": false,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-09-12T15:29:40.144Z",
@@ -2077,6 +2094,20 @@
       "standby": false,
       "urgente": false,
       "createdAt": "2026-09-26T16:46:23.770Z",
+      "order": null
+    },
+    {
+      "id": "KIO2TqwBtu7bRJ7gJto9",
+      "bus": "A5124",
+      "desc": "Cigolii abitacolo",
+      "date": [
+        "2026-12-24"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-26T08:46:54.711Z",
       "order": null
     },
     {
@@ -3638,7 +3669,8 @@
       "bus": "A5124",
       "desc": "Fendinebbia dx fuori servizio",
       "date": [
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-24"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -4042,7 +4074,7 @@
       "desc": "Gas di scarico nell’abitacolo",
       "date": [],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-12-18T08:07:52.267Z",
@@ -4906,6 +4938,20 @@
       "standby": false,
       "urgente": false,
       "createdAt": "2026-07-26T23:04:27.047Z",
+      "order": null
+    },
+    {
+      "id": "j2AGoniTmV8LbLVaR9d3",
+      "bus": "K1098",
+      "desc": "Spia ABS",
+      "date": [
+        "2026-12-24"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-26T08:44:49.492Z",
       "order": null
     },
     {
@@ -6764,6 +6810,8 @@
         "2026-12-14",
         "2026-12-21",
         "2026-12-21",
+        "2026-12-23",
+        "2026-12-23",
         "2026-12-24"
       ],
       "stato": "aperta",
