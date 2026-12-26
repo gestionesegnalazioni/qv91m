@@ -6,8 +6,8 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<meta name="app-version" content="9.79">
-<title>Gestione Bus v9.79</title>
+<meta name="app-version" content="9.80">
+<title>Gestione Bus v9.80</title>
 <link rel="icon" type="image/svg+xml" href="icon.svg?v=920">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon-v889.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -172,7 +172,8 @@
     border-color:var(--green);
   }
 
-  .btn-share-main {
+  .btn-share-main,
+  .btn-bus-note {
     background:linear-gradient(135deg,#dbeafe 0%,#bae6fd 48%,#7dd3fc 100%);
     color:#082f49;
     border:1px solid #bae6fd;
@@ -185,7 +186,15 @@
     box-shadow:0 10px 24px rgba(56,189,248,.24);
   }
 
-  .btn-share-main:active {
+  .btn-bus-note {
+    background:linear-gradient(135deg,#fce7f3 0%,#f9a8d4 52%,#f472b6 100%);
+    color:#500724;
+    border-color:#fbcfe8;
+    box-shadow:0 10px 24px rgba(236,72,153,.22);
+  }
+
+  .btn-share-main:active,
+  .btn-bus-note:active {
     transform:scale(.985);
   }
 
@@ -1595,6 +1604,21 @@
     padding:12px;
     resize:vertical;
   }
+
+  #busNoteDialog {
+    margin:auto;
+    width:min(480px, 100% - 32px);
+    max-height:calc(100dvh - 32px);
+    background:var(--panel);
+    color:var(--text);
+  }
+  #busNoteDialog::backdrop { background:rgba(0,0,0,.72); }
+  #busNoteDialog h2 { color:#f9a8d4; font-size:1.1rem; }
+  #busNoteDialog textarea { display:block; font-size:1rem; line-height:1.45; }
+  #busNoteDialog textarea:focus { border-color:#f9a8d4; }
+  #busNoteDialog button { min-width:0; flex:1; min-height:44px; font-size:.9rem; }
+  #busNoteDialog .btn-ghost { color:var(--text); }
+  #busNoteError:not(:empty) { margin-top:10px; color:#fca5a5; font-size:.9rem; }
 
   /* Testo leggibile durante l'inserimento e la modifica delle anomalie */
   #formDesc {
@@ -3560,6 +3584,16 @@
   </div>
 </div>
 
+<dialog class="modal" id="busNoteDialog" aria-labelledby="busNoteTitle">
+  <h2><label id="busNoteTitle" for="busNoteInput"></label></h2>
+  <textarea id="busNoteInput" rows="6" placeholder="Scrivi un messaggio per questo mezzo…" autofocus></textarea>
+  <p id="busNoteError" role="alert"></p>
+  <div class="modal-footer">
+    <button type="button" class="btn-ghost" onclick="this.closest('dialog').close()">Annulla</button>
+    <button type="button" class="btn-bus-note" id="busNoteSave">Salva</button>
+  </div>
+</dialog>
+
 <div class="modal-overlay" id="mileageModalOverlay">
   <div class="modal mileage-modal">
     <h2>Km</h2>
@@ -3614,7 +3648,7 @@
 
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/12.13.0/firebase-app.js";
-import { getFirestore, collection, doc, onSnapshot, addDoc, setDoc, updateDoc, deleteDoc, getDocs } from "https://www.gstatic.com/firebasejs/12.13.0/firebase-firestore.js";
+import { getFirestore, collection, doc, onSnapshot, addDoc, setDoc, updateDoc, deleteDoc, getDocs, runTransaction } from "https://www.gstatic.com/firebasejs/12.13.0/firebase-firestore.js";
 import { initializeAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged, setPersistence, indexedDBLocalPersistence, browserLocalPersistence, browserPopupRedirectResolver } from "https://www.gstatic.com/firebasejs/12.13.0/firebase-auth.js";
 
 const firebaseConfig = {
@@ -3645,6 +3679,8 @@ let modifiche = [];
 let attentionReportEntries = [];
 try { buses = JSON.parse(localStorage.getItem('cache_buses') || '[]'); segnalazioni = JSON.parse(localStorage.getItem('cache_seg') || '[]'); } catch (_) {}
 let selectedBus = null;
+const busesWithNotes = new Set(['K2092', 'K2093', 'K2096']);
+const busNoteDialog = document.getElementById('busNoteDialog');
 let editingSegId = null;
 let currentBusForModal = null;
 let archiveVisible = false;
@@ -4940,6 +4976,7 @@ window.selectBus = function(mat, fromHistory = false) {
 };
 
 window.closeDetail = function(fromHistory = false) {
+  if (busNoteDialog.open) busNoteDialog.close();
   if (!fromHistory && window.history.state?.gestioneBusView === 'detail') {
     window.history.back();
     return;
@@ -5228,10 +5265,62 @@ function showBusDetail(mat) {
       <button class="btn-out-service ${bus?.fuoriServizio ? 'active' : ''}" onclick="toggleSelectedBusOutOfService()">${bus?.fuoriServizio ? 'Metti in servizio' : 'Fuori servizio'}</button>
       <button class="btn-urgent-bus ${bus?.urgente ? 'active' : ''}" onclick="toggleBusUrgent()">${bus?.urgente ? 'Da monitorare ✓' : 'Da monitorare'}</button>
       <button class="btn-share-main" onclick="openShareModal()">Condividi anomalie</button>
+      ${bus && busesWithNotes.has(mat) ? `
+        <button class="btn-bus-note" aria-haspopup="dialog" onclick="openBusNote()">Note${String(bus.notaMezzo || '').trim() ? ' ✓' : ''}</button>` : ''}
     </div>`;
 
   document.getElementById('detailContent').innerHTML = html;
 }
+
+window.openBusNote = function() {
+  const bus = buses.find(b => b.matricola === selectedBus);
+  if (!bus || !busesWithNotes.has(bus.matricola)) return;
+
+  const input = document.getElementById('busNoteInput');
+  const save = document.getElementById('busNoteSave');
+  const cancel = busNoteDialog.querySelector('.btn-ghost');
+  const error = document.getElementById('busNoteError');
+  if (save.disabled) return showToast('Salvataggio in corso…');
+
+  // La finestra resta indipendente dai ridisegni della scheda durante la sincronizzazione.
+  const original = String(bus.notaMezzo || '');
+  document.getElementById('busNoteTitle').textContent = 'Note · ' + bus.matricola;
+  input.value = original;
+  error.textContent = '';
+  busNoteDialog.oncancel = event => {
+    if (save.disabled) event.preventDefault();
+  };
+  save.onclick = async () => {
+    const notaMezzo = input.value.trim();
+    if (notaMezzo === original) return busNoteDialog.close();
+    error.textContent = '';
+    input.readOnly = cancel.disabled = save.disabled = true;
+    save.textContent = 'Salvataggio…';
+    try {
+      const ref = doc(db, 'buses', bus.id);
+      const saved = await runTransaction(db, async transaction => {
+        const current = (await transaction.get(ref)).data();
+        if (current?.matricola !== bus.matricola || String(current.notaMezzo || '') !== original) return false;
+        transaction.update(ref, { notaMezzo });
+        return true;
+      });
+      if (!saved) {
+        error.textContent = 'La nota è cambiata. Copia il tuo testo e riapri le note per leggere la versione aggiornata.';
+        return;
+      }
+      busNoteDialog.close();
+      showToast(notaMezzo ? 'Nota salvata' : 'Nota cancellata');
+      registraModifica(bus.matricola, notaMezzo ? 'Nota del mezzo aggiornata' : 'Nota del mezzo cancellata');
+    } catch (err) {
+      console.error('Salvataggio nota del mezzo non riuscito', err);
+      error.textContent = 'Nota non salvata. Controlla la connessione e riprova.';
+    } finally {
+      input.readOnly = cancel.disabled = save.disabled = false;
+      save.textContent = 'Salva';
+    }
+  };
+  busNoteDialog.showModal();
+};
 
 function formatMileageNumber(value) {
   const digits = String(value ?? '').replace(/\D/g, '').replace(/^0+(?=\d)/, '');
@@ -6053,7 +6142,11 @@ window.importaDati = async function(event) {
 
       for (const item of data.buses || []) {
         const mat = typeof item === 'string' ? item : item.matricola;
-        if (mat) await addDoc(collection(db, 'buses'), { matricola:mat, fuoriServizio:!!item.fuoriServizio, urgente:!!item.urgente });
+        if (mat) {
+          const bus = { matricola:mat, fuoriServizio:!!item.fuoriServizio, urgente:!!item.urgente };
+          if (busesWithNotes.has(mat) && typeof item.notaMezzo === 'string') bus.notaMezzo = item.notaMezzo;
+          await addDoc(collection(db, 'buses'), bus);
+        }
       }
 
       for (const seg of data.segnalazioni || []) {
