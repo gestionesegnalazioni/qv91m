@@ -6,8 +6,8 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<meta name="app-version" content="9.81">
-<title>Gestione Bus v9.81</title>
+<meta name="app-version" content="9.82">
+<title>Gestione Bus v9.82</title>
 <link rel="icon" type="image/svg+xml" href="icon.svg?v=920">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon-v889.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -1603,6 +1603,74 @@
     min-height:110px;
     padding:12px;
     resize:vertical;
+  }
+
+  .bus-notes { scroll-margin-block:14px; }
+  .bus-notes > .btn-bus-note { position:relative; }
+  .bus-notes > .btn-bus-note::after {
+    content:'';
+    position:absolute;
+    top:50%;
+    right:20px;
+    width:7px;
+    height:7px;
+    border:solid currentColor;
+    border-width:0 2px 2px 0;
+    transform:translateY(-70%) rotate(45deg);
+  }
+  .bus-notes > [aria-expanded="true"]::after {
+    transform:translateY(-30%) rotate(225deg);
+  }
+  .bus-notes-panel {
+    margin-top:10px;
+    padding:0 12px 12px;
+    border:1px solid rgba(249,168,212,.32);
+    border-radius:18px;
+    background:#181520;
+  }
+  .bus-notes-panel .empty { padding:18px 0 6px; color:#d5c9d4; }
+  .bus-note-row {
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:12px 0;
+    border-bottom:1px solid rgba(249,168,212,.18);
+  }
+  .bus-note-text {
+    flex:1;
+    min-width:0;
+    white-space:pre-wrap;
+    overflow-wrap:anywhere;
+    font-size:1rem;
+    line-height:1.45;
+  }
+  .bus-note-actions { display:flex; flex-wrap:wrap; gap:6px; }
+  .bus-notes-panel button {
+    min-height:40px;
+    padding:8px 12px;
+    font-weight:700;
+    font-size:.875rem;
+    border-radius:12px;
+    color:#fbcfe8;
+    border:1px solid rgba(249,168,212,.3);
+    background:rgba(249,168,212,.09);
+  }
+  .bus-note-actions .bus-note-delete {
+    color:#fca5a5;
+    border-color:rgba(248,113,113,.32);
+    background:rgba(248,113,113,.09);
+  }
+  .bus-notes-panel .bus-note-add {
+    width:100%;
+    margin-top:12px;
+    min-height:44px;
+    border-radius:999px;
+    background:#fbcfe8;
+    color:#500724;
+  }
+  .bus-notes-panel button:active { opacity:.78; }
+  @media (max-width:560px) {
+    .bus-note-actions { flex-direction:column; }
   }
 
   #busNoteDialog {
@@ -3681,6 +3749,7 @@ try { buses = JSON.parse(localStorage.getItem('cache_buses') || '[]'); segnalazi
 let selectedBus = null;
 const busesWithNotes = new Set(['K2092', 'K2093', 'K2096']);
 const busNoteDialog = document.getElementById('busNoteDialog');
+let busNotesExpanded = false;
 let editingSegId = null;
 let currentBusForModal = null;
 let archiveVisible = false;
@@ -4959,6 +5028,7 @@ window.selectBus = function(mat, fromHistory = false) {
   openSegIds.clear();
   openNoteIds.clear();
   archiveVisible = false;
+  busNotesExpanded = false;
   selectedBus = mat;
 
   document.getElementById('edgeBackCapture')?.classList.remove('active');
@@ -4976,6 +5046,7 @@ window.selectBus = function(mat, fromHistory = false) {
 };
 
 window.closeDetail = function(fromHistory = false) {
+  busNotesExpanded = false;
   if (busNoteDialog.open) busNoteDialog.close();
   if (!fromHistory && window.history.state?.gestioneBusView === 'detail') {
     window.history.back();
@@ -5264,15 +5335,96 @@ function showBusDetail(mat) {
       </div>
       <button class="btn-out-service ${bus?.fuoriServizio ? 'active' : ''}" onclick="toggleSelectedBusOutOfService()">${bus?.fuoriServizio ? 'Metti in servizio' : 'Fuori servizio'}</button>
       <button class="btn-urgent-bus ${bus?.urgente ? 'active' : ''}" onclick="toggleBusUrgent()">${bus?.urgente ? 'Da monitorare ✓' : 'Da monitorare'}</button>
-      ${bus && busesWithNotes.has(mat) ? `
-        <button class="btn-bus-note" aria-haspopup="dialog" onclick="openBusNote()">Note${String(bus.notaMezzo || '').trim() ? ' ✓' : ''}</button>` : ''}
+      ${renderBusNotes(bus)}
       <button class="btn-share-main" onclick="openShareModal()">Condividi anomalie</button>
     </div>`;
 
   document.getElementById('detailContent').innerHTML = html;
 }
 
-window.openBusNote = function() {
+// La nota singola della versione 9.81 resta al suo posto anche dopo nuove aggiunte.
+function getBusNotes(bus) {
+  const notes = Array.isArray(bus.elencoNoteMezzo) ? bus.elencoNoteMezzo : [];
+  const previous = String(bus.notaMezzo || '');
+  return previous.trim() ? [{ id:'legacy', testo:previous }, ...notes] : notes;
+}
+
+function renderBusNotes(bus) {
+  if (!bus || !busesWithNotes.has(bus.matricola)) return '';
+  const notes = getBusNotes(bus);
+  return `
+    <div class="bus-notes">
+      <button type="button" class="btn-bus-note" aria-expanded="${busNotesExpanded}" aria-controls="busNotesPanel" onclick="toggleBusNotes(this)">Note${notes.length ? ' ✓' : ''}</button>
+      <div class="bus-notes-panel" id="busNotesPanel" ${busNotesExpanded ? '' : 'hidden'}>
+        ${notes.length ? notes.map((note, i) => `
+          <div class="bus-note-row">
+            <p class="bus-note-text" id="bus-note-${i}">${esc(note.testo)}</p>
+            <div class="bus-note-actions" data-note-id="${esc(note.id)}">
+              <button type="button" aria-describedby="bus-note-${i}" aria-haspopup="dialog" onclick="openBusNote(this.parentElement.dataset.noteId)">Modifica</button>
+              <button type="button" class="bus-note-delete" aria-describedby="bus-note-${i}" onclick="deleteBusNote(this.parentElement.dataset.noteId)">Elimina</button>
+            </div>
+          </div>`).join('') : '<div class="empty">Nessuna nota per questo mezzo.</div>'}
+        <button type="button" class="bus-note-add" aria-haspopup="dialog" onclick="openBusNote()">+ Aggiungi nota</button>
+      </div>
+    </div>`;
+}
+
+window.toggleBusNotes = function(button) {
+  busNotesExpanded = !busNotesExpanded;
+  button.setAttribute('aria-expanded', String(busNotesExpanded));
+  document.getElementById('busNotesPanel').hidden = !busNotesExpanded;
+  if (busNotesExpanded) {
+    const group = button.closest('.bus-notes');
+    group.scrollIntoView({ block:group.offsetHeight > window.innerHeight ? 'start' : 'nearest' });
+  }
+};
+
+// Rileggi l'elenco dentro la transazione per conservare le altre note anche
+// se qualcuno le ha aggiunte o modificate mentre la finestra era aperta.
+async function writeBusNote(bus, original, text) {
+  if (!busesWithNotes.has(bus.matricola)) return false;
+  const ref = doc(db, 'buses', bus.id);
+  const added = original ? null : { id:crypto.randomUUID(), testo:text };
+  return runTransaction(db, async transaction => {
+    const current = (await transaction.get(ref)).data();
+    if (current?.matricola !== bus.matricola) return false;
+    const notes = current.elencoNoteMezzo || [];
+    if (added) {
+      transaction.update(ref, { elencoNoteMezzo:[...notes, added] });
+    } else if (original.id === 'legacy') {
+      if (current.notaMezzo !== original.testo) return false;
+      transaction.update(ref, { notaMezzo:text ?? '' });
+    } else {
+      const index = notes.findIndex(n => n.id === original.id);
+      if (index < 0 || notes[index].testo !== original.testo) return false;
+      const updated = [...notes];
+      if (text === null) updated.splice(index, 1);
+      else updated[index] = { ...notes[index], testo:text };
+      transaction.update(ref, { elencoNoteMezzo:updated });
+    }
+    return true;
+  });
+}
+
+window.deleteBusNote = async function(id) {
+  const bus = buses.find(b => b.matricola === selectedBus);
+  if (!bus || !busesWithNotes.has(bus.matricola)) return;
+  const note = getBusNotes(bus).find(n => n.id === id);
+  if (!note || !confirm('Eliminare questa nota del mezzo ' + bus.matricola + '?')) return;
+  try {
+    if (!await writeBusNote(bus, note, null)) {
+      showToast('Nota già modificata o eliminata');
+      return;
+    }
+    showToast('Nota eliminata');
+    registraModifica(bus.matricola, 'Nota del mezzo eliminata');
+  } catch (err) {
+    console.error('Eliminazione nota non riuscita', err);
+    showToast('Nota non eliminata. Riprova.');
+  }
+};
+
+window.openBusNote = function(id) {
   const bus = buses.find(b => b.matricola === selectedBus);
   if (!bus || !busesWithNotes.has(bus.matricola)) return;
 
@@ -5283,34 +5435,34 @@ window.openBusNote = function() {
   if (save.disabled) return showToast('Salvataggio in corso…');
 
   // La finestra resta indipendente dai ridisegni della scheda durante la sincronizzazione.
-  const original = String(bus.notaMezzo || '');
-  document.getElementById('busNoteTitle').textContent = 'Note · ' + bus.matricola;
-  input.value = original;
+  const original = id ? getBusNotes(bus).find(note => note.id === id) : null;
+  if (id && !original) return showToast('Nota non più disponibile');
+  document.getElementById('busNoteTitle').textContent = (original ? 'Modifica nota' : 'Aggiungi nota') + ' · ' + bus.matricola;
+  input.value = original?.testo || '';
   error.textContent = '';
   busNoteDialog.oncancel = event => {
     if (save.disabled) event.preventDefault();
   };
   save.onclick = async () => {
     const notaMezzo = input.value.trim();
-    if (notaMezzo === original) return busNoteDialog.close();
+    if (!notaMezzo) {
+      error.textContent = 'Scrivi una nota prima di salvare.';
+      input.focus();
+      return;
+    }
+    if (notaMezzo === original?.testo) return busNoteDialog.close();
     error.textContent = '';
     input.readOnly = cancel.disabled = save.disabled = true;
     save.textContent = 'Salvataggio…';
     try {
-      const ref = doc(db, 'buses', bus.id);
-      const saved = await runTransaction(db, async transaction => {
-        const current = (await transaction.get(ref)).data();
-        if (current?.matricola !== bus.matricola || String(current.notaMezzo || '') !== original) return false;
-        transaction.update(ref, { notaMezzo });
-        return true;
-      });
+      const saved = await writeBusNote(bus, original, notaMezzo);
       if (!saved) {
-        error.textContent = 'La nota è cambiata. Copia il tuo testo e riapri le note per leggere la versione aggiornata.';
+        error.textContent = 'La nota è cambiata o è stata eliminata. Copia il tuo testo e ricontrolla l’elenco.';
         return;
       }
       busNoteDialog.close();
-      showToast(notaMezzo ? 'Nota salvata' : 'Nota cancellata');
-      registraModifica(bus.matricola, notaMezzo ? 'Nota del mezzo aggiornata' : 'Nota del mezzo cancellata');
+      showToast(original ? 'Nota modificata' : 'Nota aggiunta');
+      registraModifica(bus.matricola, original ? 'Nota del mezzo aggiornata' : 'Nota del mezzo aggiunta');
     } catch (err) {
       console.error('Salvataggio nota del mezzo non riuscito', err);
       error.textContent = 'Nota non salvata. Controlla la connessione e riprova.';
@@ -6144,7 +6296,10 @@ window.importaDati = async function(event) {
         const mat = typeof item === 'string' ? item : item.matricola;
         if (mat) {
           const bus = { matricola:mat, fuoriServizio:!!item.fuoriServizio, urgente:!!item.urgente };
-          if (busesWithNotes.has(mat) && typeof item.notaMezzo === 'string') bus.notaMezzo = item.notaMezzo;
+          if (busesWithNotes.has(mat)) {
+            if (typeof item.notaMezzo === 'string') bus.notaMezzo = item.notaMezzo;
+            if (Array.isArray(item.elencoNoteMezzo)) bus.elencoNoteMezzo = item.elencoNoteMezzo;
+          }
           await addDoc(collection(db, 'buses'), bus);
         }
       }
