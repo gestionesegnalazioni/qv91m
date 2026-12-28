@@ -1,7 +1,22 @@
 {
-  "aggiornatoIl": "2026-12-27T08:38:22.932Z",
-  "numeroSegnalazioni": 401,
+  "aggiornatoIl": "2026-12-28T12:16:56.022Z",
+  "numeroSegnalazioni": 413,
   "segnalazioni": [
+    {
+      "id": "0T36s8fV6UoAlzYiHqNJ",
+      "bus": "K2093",
+      "desc": "Tip Tap fuori servizio",
+      "date": [
+        "2026-11-12",
+        "2026-11-13"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-27T11:03:21.858Z",
+      "order": null
+    },
     {
       "id": "0cYEr5uo7sRHBgS3OJiH",
       "bus": "K1105",
@@ -170,7 +185,8 @@
         "2026-09-15",
         "2026-09-16",
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-04"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -318,7 +334,8 @@
       "date": [
         "2026-11-20",
         "2026-11-21",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-26"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -393,6 +410,8 @@
       "bus": "K2096",
       "desc": "Spia gas di scarico",
       "date": [
+        "2026-12-03",
+        "2026-12-14",
         "2026-12-17",
         "2026-12-23"
       ],
@@ -538,6 +557,20 @@
       "order": null
     },
     {
+      "id": "4naapxJUJyCIYuvsgGiS",
+      "bus": "K2092",
+      "desc": "AVM spenta",
+      "date": [
+        "2025-07-10"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-27T12:35:33.070Z",
+      "order": null
+    },
+    {
       "id": "4pVouZaQV1zautikcvrL",
       "bus": "K3140",
       "desc": "Aria fredda da sbrinatore e riscaldamento",
@@ -666,7 +699,9 @@
       "date": [
         "2026-11-28",
         "2026-12-02",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-26",
+        "2026-12-27"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -913,11 +948,14 @@
       "bus": "K2093",
       "desc": "Sedile perde pressione e si appoggia sul ferro",
       "date": [
+        "2026-04-23",
         "2026-09-18",
-        "2026-09-23"
+        "2026-09-23",
+        "2026-12-15",
+        "2026-12-21"
       ],
       "stato": "aperta",
-      "pregressa": true,
+      "pregressa": false,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-09-18T16:20:10.385Z",
@@ -1500,7 +1538,7 @@
         "2026-12-18"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-12-10T23:27:59.411Z",
@@ -1587,6 +1625,7 @@
       "date": [
         "2025-10-01",
         "2026-01-19",
+        "2026-09-07",
         "2026-11-25",
         "2026-11-27",
         "2026-12-17",
@@ -1653,7 +1692,8 @@
       "bus": "A5119",
       "desc": "Vibrazioni in marcia",
       "date": [
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-27"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -1678,6 +1718,26 @@
       "order": null
     },
     {
+      "id": "FvhAyTE5gVgT9cG9NwgN",
+      "bus": "K2092",
+      "desc": "Problemi sedile, non si livella",
+      "date": [
+        "2025-11-05",
+        "2025-11-06",
+        "2025-11-10",
+        "2025-11-21",
+        "2025-12-12",
+        "2026-02-28",
+        "2026-12-04"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-27T12:38:06.425Z",
+      "order": null
+    },
+    {
       "id": "G03YExWHMTden0pa2L2o",
       "bus": "A5124",
       "desc": "AVM si riavvia in continuazione",
@@ -1689,13 +1749,30 @@
         "2026-11-21",
         "2026-11-24",
         "2026-12-09",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-26"
       ],
       "stato": "aperta",
       "pregressa": false,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-11-20T19:36:03.296Z",
+      "order": null
+    },
+    {
+      "id": "G64DW9rHr6oMwNA1P6dB",
+      "bus": "K2093",
+      "desc": "Tira a destra",
+      "date": [
+        "2025-04-11",
+        "2025-12-31",
+        "2026-11-11"
+      ],
+      "stato": "aperta",
+      "pregressa": true,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-27T11:19:29.805Z",
       "order": null
     },
     {
@@ -2016,6 +2093,31 @@
       "order": 1
     },
     {
+      "id": "IvmDqWp5Xcws8s39wtpT",
+      "bus": "K2093",
+      "desc": "Manca guarnizione per regolare l’inclinazione del sedile autista",
+      "date": [
+        "2025-11-09",
+        "2025-12-06",
+        "2025-12-11",
+        "2025-12-12",
+        "2025-12-15",
+        "2025-12-17",
+        "2025-12-27",
+        "2026-01-03",
+        "2026-01-04",
+        "2026-01-05",
+        "2026-01-24",
+        "2026-12-11"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-27T11:01:52.507Z",
+      "order": null
+    },
+    {
       "id": "J1n0xluyABMT2F46CIA9",
       "bus": "K1106",
       "desc": "Malfunzionamento aria condizionata",
@@ -2115,7 +2217,8 @@
       "bus": "A5124",
       "desc": "Cigolii abitacolo",
       "date": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-26"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -2479,6 +2582,20 @@
       "order": null
     },
     {
+      "id": "Mgh9I3LOhoTIA06zbx5g",
+      "bus": "A4188",
+      "desc": "Malfunzionamento riscaldamento",
+      "date": [
+        "2026-12-26"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-27T11:11:16.058Z",
+      "order": null
+    },
+    {
       "id": "MnJ5nPjBzEA0w2flkMV5",
       "bus": "A5119",
       "desc": "Sospensioni scariche",
@@ -2525,6 +2642,8 @@
       "bus": "K2096",
       "desc": "Inclinazione sedile autista fuori servizio",
       "date": [
+        "2025-12-01",
+        "2026-01-19",
         "2026-12-19"
       ],
       "stato": "aperta",
@@ -2537,8 +2656,12 @@
     {
       "id": "MwDXhLVweTSKqsKXyy1j",
       "bus": "K2096",
-      "desc": "Scalino porta ant",
+      "desc": "Porta ant si blocca",
       "date": [
+        "2026-06-04",
+        "2026-09-07",
+        "2026-12-01",
+        "2026-12-14",
         "2026-12-23"
       ],
       "stato": "aperta",
@@ -2722,6 +2845,8 @@
       "desc": "Malfunzionamento impianto di climatizzazione",
       "date": [
         "2023-09-07",
+        "2025-06-09",
+        "2025-06-23",
         "2026-06-08",
         "2026-07-13",
         "2026-07-14",
@@ -3054,6 +3179,7 @@
       "bus": "K2096",
       "desc": "Campanello fuori servizio",
       "date": [
+        "2026-09-07",
         "2026-11-27"
       ],
       "stato": "aperta",
@@ -3134,7 +3260,8 @@
       "desc": "Spia rossa gomme",
       "date": [
         "2026-12-03",
-        "2026-12-13"
+        "2026-12-13",
+        "2026-12-27"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -3257,6 +3384,20 @@
       "standby": false,
       "urgente": false,
       "createdAt": "2026-12-04T12:44:30.747Z",
+      "order": null
+    },
+    {
+      "id": "Sreb96YDKvXm4lu7Fb2K",
+      "bus": "K2096",
+      "desc": "Motore in protezione con spia rossa accesa",
+      "date": [
+        "2026-12-14"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-27T10:47:08.522Z",
       "order": null
     },
     {
@@ -3625,7 +3766,8 @@
         "2026-05-28",
         "2026-09-15",
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-04"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -3641,10 +3783,13 @@
       "date": [
         "2025-08-09",
         "2026-08-23",
-        "2026-08-23"
+        "2026-08-23",
+        "2026-08-23",
+        "2026-08-23",
+        "2026-12-03"
       ],
       "stato": "aperta",
-      "pregressa": true,
+      "pregressa": false,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-08-28T15:57:22.410Z",
@@ -3684,7 +3829,8 @@
       "desc": "Fendinebbia dx fuori servizio",
       "date": [
         "2026-12-09",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-26"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -3803,11 +3949,11 @@
         "2025-12-31",
         "2026-01-05",
         "2026-01-07",
-        "2026-01-20",
+        "2026-01-24",
         "2026-01-26"
       ],
       "stato": "aperta",
-      "pregressa": true,
+      "pregressa": false,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-11-18T07:40:27.792Z",
@@ -4049,6 +4195,21 @@
       "order": null
     },
     {
+      "id": "aM2HC1tuHbM0KWoRntWb",
+      "bus": "K2093",
+      "desc": "Perde aria durante la marcia",
+      "date": [
+        "2025-11-09",
+        "2025-11-26"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-27T11:25:16.963Z",
+      "order": null
+    },
+    {
       "id": "aVOeIWmC3ywdBAk0JIah",
       "bus": "A5119",
       "desc": "Spia rossa gomme",
@@ -4059,7 +4220,9 @@
         "2026-12-14",
         "2026-12-17",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-26",
+        "2026-12-27"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -4116,7 +4279,7 @@
         "2026-12-20"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-12-20T19:52:13.296Z",
@@ -4276,6 +4439,7 @@
       "bus": "K2093",
       "desc": "Clacson fuori servizio",
       "date": [
+        "2025-06-21",
         "2026-04-02"
       ],
       "stato": "aperta",
@@ -4640,6 +4804,7 @@
       "bus": "K2093",
       "desc": "Spia motore gialla",
       "date": [
+        "2025-11-09",
         "2026-03-26"
       ],
       "stato": "aperta",
@@ -4905,6 +5070,20 @@
       "order": null
     },
     {
+      "id": "hy83lCsY6xmyzYGbKUIh",
+      "bus": "K2096",
+      "desc": "Sbrinatore fuori servizio",
+      "date": [
+        "2026-09-17"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-27T10:55:15.577Z",
+      "order": null
+    },
+    {
       "id": "ieQDTFuPZgqJxo3YDUdx",
       "bus": "A5060",
       "desc": "Difficoltà ad ancorare il carrello sedile autista",
@@ -5043,6 +5222,23 @@
       "order": 0
     },
     {
+      "id": "k0SnXhSJwgCR9TvyNuBS",
+      "bus": "K2092",
+      "desc": "Spia EBS",
+      "date": [
+        "2025-10-17",
+        "2025-11-27",
+        "2025-11-29",
+        "2025-11-30"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-27T12:36:54.817Z",
+      "order": null
+    },
+    {
       "id": "k34Y46Ns9p2dINpYdh4D",
       "bus": "K1043",
       "desc": "Entrambi i retrovisori non si regolano",
@@ -5116,7 +5312,9 @@
         "2026-07-22",
         "2026-09-17",
         "2026-10-08",
-        "2026-10-09"
+        "2026-10-09",
+        "2026-12-04",
+        "2026-12-07"
       ],
       "stato": "aperta",
       "pregressa": true,
@@ -5293,8 +5491,10 @@
       "bus": "K2093",
       "desc": "Telecamera retromarcia fuori servizio",
       "date": [
+        "2026-04-23",
         "2026-09-23",
-        "2026-11-18"
+        "2026-11-18",
+        "2026-12-21"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -5340,7 +5540,8 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-21",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-27"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -6136,13 +6337,14 @@
       "bus": "K2093",
       "desc": "Posizione post dx fuori servizio",
       "date": [
+        "2025-12-17",
         "2026-11-02",
         "2026-11-12",
         "2026-11-16",
         "2026-11-18"
       ],
       "stato": "aperta",
-      "pregressa": true,
+      "pregressa": false,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-10-11T07:10:52.074Z",
@@ -6333,6 +6535,24 @@
       "order": null
     },
     {
+      "id": "ujL6uZIfYr6ipa1GxOoQ",
+      "bus": "K2092",
+      "desc": "Problemi porta ant",
+      "date": [
+        "2025-07-10",
+        "2025-07-29",
+        "2025-08-01",
+        "2026-01-19",
+        "2026-06-04"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-27T12:34:43.703Z",
+      "order": null
+    },
+    {
       "id": "uyBGGB4NuCLNWyaXnTd5",
       "bus": "K1114",
       "desc": "Usura freni",
@@ -6404,6 +6624,24 @@
       "standby": false,
       "urgente": false,
       "createdAt": "2026-11-15T12:23:41.081Z",
+      "order": null
+    },
+    {
+      "id": "vlmhM1vd1WP8DIfGCH3E",
+      "bus": "K2093",
+      "desc": "Luce autista fuori servizio",
+      "date": [
+        "2025-11-09",
+        "2025-12-11",
+        "2025-12-12",
+        "2025-12-15",
+        "2025-12-17"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-27T11:23:44.877Z",
       "order": null
     },
     {
@@ -6792,6 +7030,8 @@
       "bus": "K2096",
       "desc": "Spia anomalia motore",
       "date": [
+        "2026-12-03",
+        "2026-12-14",
         "2026-12-17",
         "2026-12-23"
       ],
@@ -6819,11 +7059,19 @@
     {
       "id": "yYryn04ZP7q7Ev5JLnzB",
       "bus": "K2093",
-      "desc": "Manca tendina parasole",
+      "desc": "Manca tendina parasole frontale",
       "date": [
+        "2025-11-11",
+        "2026-01-03",
+        "2026-12-05",
+        "2026-12-07",
+        "2026-12-11",
         "2026-12-14",
+        "2026-12-15",
+        "2026-12-18",
         "2026-12-21",
         "2026-12-21",
+        "2026-12-22",
         "2026-12-23",
         "2026-12-23",
         "2026-12-24"
