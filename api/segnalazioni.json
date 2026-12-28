@@ -1,5 +1,5 @@
 {
-  "aggiornatoIl": "2026-12-28T12:16:56.022Z",
+  "aggiornatoIl": "2026-12-28T22:45:08.799Z",
   "numeroSegnalazioni": 413,
   "segnalazioni": [
     {
@@ -11,7 +11,7 @@
         "2026-11-13"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-12-27T11:03:21.858Z",
@@ -946,13 +946,14 @@
     {
       "id": "7fpzQYRxYyODKwpyYuWb",
       "bus": "K2093",
-      "desc": "Sedile perde pressione e si appoggia sul ferro",
+      "desc": "Sedile perde aria e si appoggia sul ferro",
       "date": [
         "2026-04-23",
         "2026-09-18",
         "2026-09-23",
         "2026-12-15",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-28"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -1534,6 +1535,7 @@
       "bus": "A4098",
       "desc": "Riscaldamento fuori servizio",
       "date": [
+        "2026-12-10",
         "2026-12-10",
         "2026-12-18"
       ],
@@ -3953,7 +3955,7 @@
         "2026-01-26"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-11-18T07:40:27.792Z",
@@ -4203,7 +4205,7 @@
         "2025-11-26"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-12-27T11:25:16.963Z",
@@ -5489,7 +5491,7 @@
     {
       "id": "lJj8YuMilJkSFZpIpa9u",
       "bus": "K2093",
-      "desc": "Telecamera retromarcia fuori servizio",
+      "desc": "Telecamera retromarcia sporca",
       "date": [
         "2026-04-23",
         "2026-09-23",
@@ -5497,7 +5499,7 @@
         "2026-12-21"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-09-25T16:31:35.132Z",
@@ -6344,7 +6346,7 @@
         "2026-11-18"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-10-11T07:10:52.074Z",
@@ -6638,7 +6640,7 @@
         "2025-12-17"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-12-27T11:23:44.877Z",
@@ -6955,7 +6957,7 @@
     {
       "id": "yIW13cJJ9F2c9NgGEvyF",
       "bus": "A2053",
-      "desc": "Riscaldamento",
+      "desc": "Riscaldamento va in blocco",
       "date": [
         "2026-10-26",
         "2026-12-22"
@@ -7074,7 +7076,8 @@
         "2026-12-22",
         "2026-12-23",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-28"
       ],
       "stato": "aperta",
       "pregressa": false,
