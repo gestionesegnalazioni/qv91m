@@ -1,5 +1,5 @@
 {
-  "aggiornatoIl": "2026-12-29T12:57:53.032Z",
+  "aggiornatoIl": "2026-12-29T20:42:25.999Z",
   "numeroSegnalazioni": 413,
   "segnalazioni": [
     {
@@ -1391,7 +1391,8 @@
         "2026-11-06",
         "2026-11-19",
         "2026-12-11",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-29"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -2929,7 +2930,7 @@
         "2026-12-16"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-12-23T10:27:43.835Z",
@@ -5511,7 +5512,9 @@
       "desc": "Spia anomalia motore",
       "date": [
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-08",
+        "2026-12-29"
       ],
       "stato": "aperta",
       "pregressa": false,
