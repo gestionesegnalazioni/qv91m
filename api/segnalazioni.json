@@ -1,5 +1,5 @@
 {
-  "aggiornatoIl": "2026-12-28T22:45:08.799Z",
+  "aggiornatoIl": "2026-12-29T04:26:37.633Z",
   "numeroSegnalazioni": 413,
   "segnalazioni": [
     {
@@ -1989,7 +1989,7 @@
         "2026-12-19"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-12-19T22:39:26.286Z",
@@ -6440,7 +6440,7 @@
         "2026-12-19"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-12-19T11:46:42.357Z",
@@ -7180,7 +7180,7 @@
         "2026-12-19"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-12-19T22:37:24.693Z",
