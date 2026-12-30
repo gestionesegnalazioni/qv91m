@@ -1,5 +1,5 @@
 {
-  "aggiornatoIl": "2026-12-29T20:42:25.999Z",
+  "aggiornatoIl": "2026-12-30T01:40:14.137Z",
   "numeroSegnalazioni": 413,
   "segnalazioni": [
     {
@@ -4254,7 +4254,7 @@
       "desc": "Gas di scarico nell’abitacolo",
       "date": [],
       "stato": "aperta",
-      "pregressa": true,
+      "pregressa": false,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-12-18T08:07:52.267Z",
