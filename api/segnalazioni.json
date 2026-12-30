@@ -1,6 +1,6 @@
 {
-  "aggiornatoIl": "2026-12-30T01:40:14.137Z",
-  "numeroSegnalazioni": 413,
+  "aggiornatoIl": "2026-12-30T08:41:24.025Z",
+  "numeroSegnalazioni": 416,
   "segnalazioni": [
     {
       "id": "0T36s8fV6UoAlzYiHqNJ",
@@ -318,7 +318,8 @@
         "2025-08-10",
         "2025-10-01",
         "2026-08-23",
-        "2026-08-23"
+        "2026-08-23",
+        "2026-12-29"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -413,7 +414,8 @@
         "2026-12-03",
         "2026-12-14",
         "2026-12-17",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-29"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -1182,7 +1184,9 @@
       "bus": "A5118",
       "desc": "Freccia lat dx",
       "date": [
-        "2026-12-13"
+        "2026-12-13",
+        "2026-12-29",
+        "2026-12-30"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -1632,7 +1636,8 @@
         "2026-11-25",
         "2026-11-27",
         "2026-12-17",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-29"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -1930,7 +1935,7 @@
         "2026-11-05"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-11-06T15:44:20.789Z",
@@ -2668,7 +2673,7 @@
         "2026-12-23"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-12-23T10:37:43.625Z",
@@ -3397,7 +3402,7 @@
         "2026-12-14"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-12-27T10:47:08.522Z",
@@ -3712,6 +3717,20 @@
       "order": null
     },
     {
+      "id": "WlfXXochkuzbRdRNc7jj",
+      "bus": "K2096",
+      "desc": "Manca gancio appendi abiti",
+      "date": [
+        "2026-12-29"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-30T08:23:03.649Z",
+      "order": null
+    },
+    {
       "id": "Wm81P631Cb79MRBlnv42",
       "bus": "K3143",
       "desc": "In fase di chiusura le porte si riaprono con veicolo in movimento",
@@ -3792,7 +3811,7 @@
         "2026-12-03"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-08-28T15:57:22.410Z",
@@ -3923,6 +3942,21 @@
       "standby": false,
       "urgente": false,
       "createdAt": "2026-11-17T15:51:35.629Z",
+      "order": null
+    },
+    {
+      "id": "YTYbnZbHK50UHIKo29vm",
+      "bus": "A5059",
+      "desc": "Faro post sx urtato",
+      "date": [
+        "2026-12-21",
+        "2026-12-29"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-30T08:25:12.437Z",
       "order": null
     },
     {
@@ -4481,6 +4515,21 @@
       "urgente": false,
       "createdAt": "2026-11-01T14:48:41.467Z",
       "order": 1
+    },
+    {
+      "id": "ceqmajvYwMOKMgZZ01xm",
+      "bus": "A5118",
+      "desc": "Luce autista",
+      "date": [
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "stato": "aperta",
+      "pregressa": false,
+      "standby": false,
+      "urgente": false,
+      "createdAt": "2026-12-30T08:19:55.101Z",
+      "order": null
     },
     {
       "id": "ceztdiMwYgT9YbJWeRvZ",
@@ -5080,7 +5129,7 @@
         "2026-09-17"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-12-27T10:55:15.577Z",
@@ -5546,7 +5595,9 @@
         "2026-12-17",
         "2026-12-21",
         "2026-12-21",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -6119,7 +6170,7 @@
         "2026-11-05"
       ],
       "stato": "aperta",
-      "pregressa": false,
+      "pregressa": true,
       "standby": false,
       "urgente": false,
       "createdAt": "2026-10-26T07:04:39.325Z",
@@ -6241,7 +6292,8 @@
         "2026-08-16",
         "2026-08-23",
         "2026-08-23",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-29"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -6848,7 +6900,8 @@
         "2026-12-09",
         "2026-12-11",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-30"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -7038,7 +7091,8 @@
         "2026-12-03",
         "2026-12-14",
         "2026-12-17",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-29"
       ],
       "stato": "aperta",
       "pregressa": false,
@@ -7080,7 +7134,8 @@
         "2026-12-23",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "stato": "aperta",
       "pregressa": false,
