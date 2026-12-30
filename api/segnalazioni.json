@@ -1,5 +1,5 @@
 {
-  "aggiornatoIl": "2026-12-30T08:41:24.025Z",
+  "aggiornatoIl": "2026-12-30T16:36:16.790Z",
   "numeroSegnalazioni": 416,
   "segnalazioni": [
     {
@@ -4286,7 +4286,12 @@
       "id": "agleZbGDdrms6Sbse4VC",
       "bus": "K1098",
       "desc": "Gas di scarico nell’abitacolo",
-      "date": [],
+      "date": [
+        "2026-12-18",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
       "stato": "aperta",
       "pregressa": false,
       "standby": false,
