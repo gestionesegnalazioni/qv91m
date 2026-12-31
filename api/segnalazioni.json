@@ -1,5 +1,5 @@
 {
-  "aggiornatoIl": "2026-12-31T18:07:34.184Z",
+  "aggiornatoIl": "2026-12-31T23:33:57.657Z",
   "numeroSegnalazioni": 416,
   "segnalazioni": [
     {
@@ -5577,7 +5577,8 @@
         "2026-12-04",
         "2026-12-08",
         "2026-12-29",
-        "2026-12-30"
+        "2026-12-30",
+        "2026-12-31"
       ],
       "stato": "aperta",
       "pregressa": false,
